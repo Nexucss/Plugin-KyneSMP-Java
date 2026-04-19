@@ -1,0 +1,4 @@
+name: Kyn_CustomItems
+version: 0.1
+main: kynos.customitems.Main
+api-version: "1.21.11"

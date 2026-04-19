@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact name="kyn_customitems:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/kyn_customitems_jar</output-path>
+    <root id="root">
+      <element id="archive" name="kyn_customitems.jar">
+        <element id="module-output" name="kyn_customitems" />
+      </element>
+    </root>
+  </artifact>
+</component>
